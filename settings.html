@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Settings | Netflix Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">NETFLIX</a>
+    <a href="index.html" class="nav-link">← Back to Browse</a>
+  </header>
+
+  <!-- SETTINGS CONTENT -->
+  <main class="settings-container">
+    <h1>Account & Playback Settings</h1>
+
+    <div class="settings-box">
+      <h2>Membership</h2>
+      <div class="setting-row">
+        <span>Current Plan</span>
+        <span class="badge">Ultra HD (4K)</span>
+      </div>
+      <div class="setting-row">
+        <span>Email</span>
+        <span>user@netflixclone.com</span>
+      </div>
+    </div>
+
+    <div class="settings-box">
+      <h2>Playback Controls</h2>
+      <div class="setting-row">
+        <label for="qualitySelect">Video Quality</label>
+        <select id="qualitySelect">
+          <option value="Auto">Auto</option>
+          <option value="High">High (4K)</option>
+          <option value="Medium">Medium (1080p)</option>
+          <option value="Low">Data Saver</option>
+        </select>
+      </div>
+
+      <div class="setting-row">
+        <label for="autoplayCheck">Autoplay next episode</label>
+        <input type="checkbox" id="autoplayCheck" checked>
+      </div>
+    </div>
+
+    <button id="saveSettingsBtn" class="btn-red">Save Settings</button>
+    <p id="saveStatus" class="status-msg"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

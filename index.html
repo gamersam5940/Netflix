@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. TOP NAVIGATION BAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo">NETFLIX</a>
+    <div class="nav-right">
+      <input type="text" id="searchInput" placeholder="Search movies...">
+      <a href="settings.html" class="nav-link">Settings</a>
+    </div>
+  </header>
+
+  <!-- 2. FEATURED HERO BANNER -->
+  <section class="hero">
+    <h1>Stranger Code</h1>
+    <p>When a junior developer accidentally deletes the production database, a team of engineers must restore the server before midnight.</p>
+    <button id="heroPlayBtn">▶ Play</button>
+  </section>
+
+  <!-- 3. MOVIE ROWS (Filled by JavaScript) -->
+  <main>
+    <h2 class="row-title">Trending Now</h2>
+    <div class="movie-row" id="trendingRow"></div>
+
+    <h2 class="row-title">Action & Sci-Fi</h2>
+    <div class="movie-row" id="actionRow"></div>
+  </main>
+
+  <!-- 4. POPUP MODAL (Hidden until a movie is clicked) -->
+  <div class="modal" id="movieModal">
+    <div class="modal-content">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <h2 id="modalTitle">Movie Title</h2>
+      <p id="modalMeta">98% Match • 2026</p>
+      <p id="modalDesc">Description goes here.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
